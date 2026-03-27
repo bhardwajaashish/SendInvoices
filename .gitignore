@@ -1,0 +1,8 @@
+node_modules/
+gen/
+dist/
+*.db
+*.sqlite
+default-*.json
+.env
+package-lock.json
