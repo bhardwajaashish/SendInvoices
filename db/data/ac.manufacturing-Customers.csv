@@ -1,6 +1,6 @@
-ID,Name,Email,Region
-c1a1f9b0-1001-4a00-b000-000000000001,Rajesh Cooling Solutions,rajesh@coolingsolutions.in,North India
-c1a1f9b0-1001-4a00-b000-000000000002,Gupta Electronics,info@guptaelectronics.in,West India
-c1a1f9b0-1001-4a00-b000-000000000003,Southern Comfort HVAC,sales@southerncomfort.in,South India
-c1a1f9b0-1001-4a00-b000-000000000004,Eastern Climate Systems,orders@easternclimate.in,East India
-c1a1f9b0-1001-4a00-b000-000000000005,Metro Air Distributors,contact@metroair.in,Central India
+ID,Name,Email,Phone,Region,Address
+c1a1f9b0-1001-4a00-b000-000000000001,Rajesh Cooling Solutions,rajesh@coolingsolutions.in,+91-11-2345-6789,North India,42 MG Road New Delhi 110001
+c1a1f9b0-1001-4a00-b000-000000000002,Gupta Electronics,info@guptaelectronics.in,+91-22-8765-4321,West India,15 Linking Road Mumbai 400050
+c1a1f9b0-1001-4a00-b000-000000000003,Southern Comfort HVAC,sales@southerncomfort.in,+91-44-5678-1234,South India,88 Anna Salai Chennai 600002
+c1a1f9b0-1001-4a00-b000-000000000004,Eastern Climate Systems,orders@easternclimate.in,+91-33-9012-3456,East India,27 Park Street Kolkata 700016
+c1a1f9b0-1001-4a00-b000-000000000005,Metro Air Distributors,contact@metroair.in,+91-40-3456-7890,Central India,103 Banjara Hills Hyderabad 500034

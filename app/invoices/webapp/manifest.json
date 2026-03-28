@@ -1,10 +1,12 @@
 {
     "_version": "1.65.0",
+
     "sap.app": {
         "id": "ac.manufacturing.invoices",
         "type": "application",
-        "title": "AC Manufacturing – Invoices",
-        "description": "List Report for Invoices",
+        "i18n": "i18n/i18n.properties",
+        "title": "{{appTitle}}",
+        "description": "{{appDescription}}",
         "applicationVersion": { "version": "1.0.0" },
         "dataSources": {
             "mainService": {
@@ -14,10 +16,57 @@
                     "odataVersion": "4.0"
                 }
             }
+        },
+        "crossNavigation": {
+            "inbounds": {
+                "ac-invoices-display": {
+                    "semanticObject": "Invoice",
+                    "action": "display",
+                    "title": "{{appTitle}}",
+                    "signature": {
+                        "parameters": {},
+                        "additionalParameters": "allowed"
+                    }
+                }
+            }
         }
     },
+
+    "sap.ui": {
+        "technology": "UI5",
+        "icons": {
+            "icon": "sap-icon://sales-order"
+        },
+        "deviceTypes": {
+            "desktop": true,
+            "tablet": true,
+            "phone": true
+        }
+    },
+
     "sap.ui5": {
+        "flexEnabled": true,
+        "handleValidation": true,
+        "contentDensities": {
+            "compact": true,
+            "cozy": true
+        },
+        "dependencies": {
+            "minUI5Version": "1.120.0",
+            "libs": {
+                "sap.m": {},
+                "sap.ui.core": {},
+                "sap.ushell": {},
+                "sap.fe.templates": {}
+            }
+        },
         "models": {
+            "i18n": {
+                "type": "sap.ui.model.resource.ResourceModel",
+                "settings": {
+                    "bundleName": "ac.manufacturing.invoices.i18n.i18n"
+                }
+            },
             "": {
                 "dataSource": "mainService",
                 "preload": true,
@@ -51,6 +100,16 @@
                         "settings": {
                             "contextPath": "/Invoices",
                             "variantManagement": "Page",
+                            "initialLoad": "Enabled",
+                            "controlConfiguration": {
+                                "@com.sap.vocabularies.UI.v1.LineItem": {
+                                    "tableSettings": {
+                                        "type": "ResponsiveTable",
+                                        "selectionMode": "Multi",
+                                        "condensedTableLayout": true
+                                    }
+                                }
+                            },
                             "navigation": {
                                 "Invoices": {
                                     "detail": {
@@ -67,11 +126,18 @@
                     "name": "sap.fe.templates.ObjectPage",
                     "options": {
                         "settings": {
-                            "contextPath": "/Invoices"
+                            "contextPath": "/Invoices",
+                            "editableHeaderContent": false,
+                            "controlConfiguration": {}
                         }
                     }
                 }
             }
         }
+    },
+
+    "sap.fiori": {
+        "registrationIds": [],
+        "archeType": "transactional"
     }
 }

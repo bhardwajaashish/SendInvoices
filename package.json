@@ -2,7 +2,7 @@
   "name": "ac-invoice-app",
   "version": "1.0.0",
   "description": "AC Manufacturing Invoice Management Application",
-  "repository": "<Add your repository here>",
+  "repository": "https://github.com/bhardwajaashish/SendInvoices.git",
   "license": "UNLICENSED",
   "private": true,
   "dependencies": {
@@ -11,7 +11,8 @@
   },
   "devDependencies": {
     "@sap/cds-dk": "^8",
-    "@sap/ux-specification": "latest"
+    "@sap/ux-specification": "latest",
+    "@cap-js/sqlite": "^1"
   },
   "scripts": {
     "start": "cds-serve",
